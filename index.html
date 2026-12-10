@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>دیسکاتیفای</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -12,13 +13,13 @@
 
         <nav>
             <ul>
-                <li><a href="index.html">خانه</a></li>
-                <li><a href="products.html">محصولات</a></li>
-                <li><a href="cart.html">سبد خرید</a></li>
-                <li><a href="orders.html">سفارش های من</a></li>
+                <li><a href="index.html" class="header-links">خانه</a></li>
+                <li><a href="products.html" class="header-links">محصولات</a></li>
+                <li><a href="cart.html" class="header-links">سبد خرید</a></li>
+                <li><a href="orders.html" class="header-links">سفارش های من</a></li>
 
                 <a href="cart.html" class="header-cart">
-                    <img src="/images/icons/grocery-store.png" alt="سبد خرید" width="2.5%">
+                    <img src="/images/icons/grocery-store.png" alt="سبد خرید" width="5%">
                     <span>0</span>
                 </a>
             </ul>
@@ -28,7 +29,7 @@
     <hr>
 
     <section class="hero" dir="rtl">
-        <img src="images/wallpaper.png" alt="wallpaper">
+        <img class="hero-wallpaper" src="images/wallpaper.png" alt="wallpaper">
 
         <div class="hero-content">
             <h1 class="hero-title">دیسکاتیفای</h1>
@@ -40,6 +41,7 @@
     <hr>
 
     <section class="genres" dir="rtl">
+        <div class="genres-cards">
         <h1 class="genres-title">دسته‌بندی‌ها</h1>
         <a href="products.html" class="genres-box">
             <img src="images/icons/headphone.png" alt="rap" width="30%">
@@ -53,6 +55,7 @@
             <img src="images/icons/headphone.png" alt="rock" width="30%">
             <span>راک</span>
         </a>
+        </div>
     </section>
 
     <hr>
@@ -63,8 +66,10 @@
         <div class="special-offers" dir="rtl">
 
             <div class="offer">
-                <img src="images/album covers/Hip Hop/NITROUS.jpg" alt="NITROUS" width="20%">
-                <img src="images/icons/discount.png" alt="discount" width="2%">
+                <div class="cover-container">
+                    <img src="images/album covers/Hip Hop/NITROUS.jpg" alt="NITROUS" class="album-cover">
+                    <img src="images/icons/discount.png" alt="discount" class="discount-icon">
+                </div>
                 <h2>NITROUS</h2>
                 <h3>دان تالیور</h3>
                 <del>1,200,000</del>
@@ -72,8 +77,10 @@
             </div>
 
             <div class="offer">
-                <img src="images/album covers/Pop/blond.jpg" alt="blond" width="20%">
-                <img src="images/icons/discount.png" alt="discount" width="2%">
+                <div class="cover-container">
+                    <img src="images/album covers/Pop/blond.jpg" alt="blond" class="album-cover">
+                    <img src="images/icons/discount.png" alt="discount" class="discount-icon">
+                </div>
                 <h2>BLOND</h2>
                 <h3>فرانک اوشن</h3>
                 <del>1,000,000</del>
@@ -81,8 +88,10 @@
             </div>
 
             <div class="offer">
-                <img src="images/album covers/Rock/Metallica (Remastered 2021).jpg" alt="Metallica" width="20%">
-                <img src="images/icons/discount.png" alt="discount" width="2%">
+                <div class="cover-container">
+                    <img src="images/album covers/Rock/Metallica (Remastered 2021).jpg" alt="Metallica" class="album-cover">
+                    <img src="images/icons/discount.png" alt="discount" class="discount-icon">
+                </div>
                 <h2>METALLICA (REMASTERED 2021)</h2>
                 <h3>متالیکا</h3>
                 <del>1,000,000</del>
@@ -90,8 +99,10 @@
             </div>
 
             <div class="offer">
-                <img src="images/album covers/Pop/After Hours.jpg" alt="After Hours" width="20%">
-                <img src="images/icons/discount.png" alt="discount" width="2%">
+                <div class="cover-container">
+                    <img src="images/album covers/Pop/After Hours.jpg" alt="After Hours" class="album-cover">
+                    <img src="images/icons/discount.png" alt="discount" class="discount-icon">
+                </div>
                 <h2>AFTER HOURS</h2>
                 <h3>د ویکند</h3>
                 <del>1,300,000</del>
@@ -107,31 +118,39 @@
         <div class="special-products">
 
             <div class="special-product">
-                <img src="images/album covers/Hip Hop/Graduation.jpg" alt="Graduation" width="20%">
-                <h2>GRADUATION</h2>
-                <h3>کانیه وست</h3>
-                <p>1,000,000</p>
+                <div class="cover-container">
+                    <img src="images/album covers/Hip Hop/Graduation.jpg" alt="Graduation" class="special-a-cover">
+                    <h2>GRADUATION</h2>
+                    <h3>کانیه وست</h3>
+                    <p>1,000,000</p>
+                </div>
             </div>
 
             <div class="special-product">
-                <img src="images/album covers/Hip Hop/Astroworld.jpg" alt="Astroworld" width="20%">
-                <h2>ASTROWORLD</h2>
-                <h3>ترویس اسکات</h3>
-                <p>1,500,000</p>
+                <div class="cover-container">
+                    <img src="images/album covers/Hip Hop/Astroworld.jpg" alt="Astroworld" class="special-a-cover">
+                    <h2>ASTROWORLD</h2>
+                    <h3>ترویس اسکات</h3>
+                    <p>1,500,000</p>
+                </div>
             </div>
 
             <div class="special-product">
-                <img src="images/album covers/Rock/The Dark Side of the Moon.jpg" alt="The Dark Side of the Moon" width="20%">
-                <h2>THE DARK SIDE OF THE MOON</h2>
-                <h3>پینک فلوید</h3>
-                <p>1,200,000</p>
+                <div class="cover-container">
+                    <img src="images/album covers/Rock/The Dark Side of the Moon.jpg" alt="The Dark Side of the Moon" class="special-a-cover">
+                    <h2>THE DARK SIDE OF THE MOON</h2>
+                    <h3>پینک فلوید</h3>
+                    <p>1,200,000</p>
+                </div>
             </div>
 
             <div class="special-product">
-                <img src="images/album covers/Pop/21.jpg" alt="21" width="20%">
-                <h2>21</h2>
-                <h3>ادل</h3>
-                <p>800,000</p>
+                <div class="cover-container">
+                    <img src="images/album covers/Pop/21.jpg" alt="21" class="special-a-cover">
+                    <h2>21</h2>
+                    <h3>ادل</h3>
+                    <p>800,000</p>
+                </div>
             </div>
 
         </div>
@@ -143,19 +162,19 @@
         <h1>مزایای فروشگاه</h1>
 
         <div class="benefit">
-            <img src="images/icons/motorbike.png" alt="ارسال رایگان" width="3%">
+            <img src="images/icons/motorbike.png" alt="ارسال رایگان" class="benefit-icon">
             <span>ارسال رایگان</span>
             <p>لازم نیست برای ارسال بسته هزینه اضافی پرداخت کنید</p>
         </div>
 
         <div class="benefit">
-            <img src="images/icons/return-guarantee.png" alt="ضمانت بازگشت کالا" width="3%">
+            <img src="images/icons/return-guarantee.png" alt="ضمانت بازگشت کالا" class="benefit-icon">
             <span>ضمانت بازگشت کالا</span>
             <p>در صورت مشکل، کالا را مرجوع کنید</p>
         </div>
 
         <div class="benefit">
-            <img src="images/icons/24hours.png" alt="پشتیبانی" width="3%">
+            <img src="images/icons/24hours.png" alt="پشتیبانی" class="benefit-icon">
             <span>پشتیبانی 24 ساعته</span>
             <p>سوالات خود را در هر ساعت از روز از ما بپرسید</p>
         </div>
@@ -165,14 +184,14 @@
 
     <footer class="footer" dir="rtl">
         <ul class="fast-links">
-            <li><a href="index.html">صفحه اصلی</a></li>
-            <li><a href="products.html">محصولات</a></li>
-            <li><a href="cart.html">سبد خرید</a></li>
+            <li><a href="index.html" class="footer-links">صفحه اصلی</a></li>
+            <li><a href="products.html" class="footer-links">محصولات</a></li>
+            <li><a href="cart.html" class="footer-links">سبد خرید</a></li>
         </ul>
         <p>حقوق این سایت محفوظ نیست و میتوانید کپی‌برداری کنید</p>
         <p>محمد رئوف</p>
         <p>405521351</p>
-        <a href="https://github.com/closedbart" target="_blank">صفحه گیت‌هاب</a>
+        <a href="https://github.com/closedbart" target="_blank" class="footer-link-github">صفحه گیت‌هاب</a>
     </footer>
     
 </body>
