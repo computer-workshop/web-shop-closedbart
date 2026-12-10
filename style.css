@@ -219,3 +219,43 @@ list-style: none;
     text-decoration: none;
     color: rgb(207, 238, 212);
 }
+
+.masir
+{
+    font-size: 15px;
+}
+
+.masir a
+{
+    color: gray;
+    text-decoration: none;
+}
+
+.filters
+{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    direction: rtl;
+    margin-right: 10px;
+}
+
+.filters button
+{
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.search-box
+{
+    display: flex;
+    gap: 10px;
+    margin-right: auto;
+}
+
+.search-box input
+{
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
