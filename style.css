@@ -242,13 +242,15 @@ body
 
 .filters button
 {
-    border-radius: 5px;
+    font-family: "Vazirmatn", sans-serif;
+    border-radius: 7.5px;
     background-color: white;
     cursor: pointer;
 }
 
 .search-box
 {
+    font-family: "Vazirmatn", sans-serif;
     display: flex;
     gap: 10px;
     margin-right: auto;
@@ -256,6 +258,7 @@ body
 
 .search-box input
 {
+    font-family: "Vazirmatn", sans-serif;
     border: 1px solid #aaa;
     border-radius: 5px;
 }
