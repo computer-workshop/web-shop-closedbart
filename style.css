@@ -125,7 +125,7 @@ body
 {
     display: flex;
     justify-content: center;
-    gap: 100px;
+    gap: 65px;
     flex-direction: row;
     direction: rtl;
     flex-wrap: wrap;
@@ -151,36 +151,13 @@ body
     width: 35px;
 }
 
-.album-cover
-{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
 .special-products
 {
     display: flex;
     justify-content: center;
     flex-direction: row;
     direction: rtl;
-    gap: 100px;   
-}
-
-.special-product
-{
-    text-align: center;
-    width: 250px;
-    flex-shrink: 0;
-}
-
-.special-a-cover
-{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
+    gap: 65px;   
 }
 
 .benefit span
@@ -361,4 +338,72 @@ body
     width: 300px;
     text-align: center;
     box-sizing: border-box;
+}
+
+.quick-view
+{
+    color: black;
+    background-color: rgb(176, 176, 176);
+    font-family: "Vazirmatn", sans-serif;
+    border-radius: 10px;
+    cursor: pointer;
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+#album-details
+{
+    width: 500px;
+    height: 500px;
+    border: solid;
+    border-radius: 12px;
+    padding: 25px;
+    font-family: "Vazirmatn", sans-serif;
+    text-align: right;
+    overflow-y: auto;
+}
+
+#album-details img
+{
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    float: right;
+    margin-left: 25px;
+    margin-top: 19px;
+}
+
+#album-details button
+{
+    background-color: rgb(255, 0, 0);
+    color: white;
+    font-family: "Vazirmatn", sans-serif;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 10px;
+    cursor: pointer;
+    display: block;
+    margin: 10px auto;
+}
+
+#album-details table
+{
+    margin: 20px auto;
+    border-collapse: collapse;
+    text-align: center;
+    border-radius: 10px;
+}
+
+#album-details th, #album-details td
+{
+    padding: 8px 15px;
+    border: 1px solid rgb(0, 0, 0);
+    text-align: center;
+}
+
+#cover-type
+{
+    font-family: "Vazirmatn", sans-serif;
 }
