@@ -407,3 +407,143 @@ body
 {
     font-family: "Vazirmatn", sans-serif;
 }
+
+.cart-title
+{
+    font-weight: bolder;
+}
+
+.your-products
+{
+    margin-right: 18px;
+}
+
+.cart-item
+{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.cart-item img
+{
+    width: 150px;
+    height: 150px;
+    margin-right: 18px;
+    object-fit: cover;
+}
+
+.cart-items
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#cart-empty
+{
+    display: none;
+}
+
+.remove-button
+{
+    text-decoration: none;
+    color: white;
+    background-color: red;
+    font-family: "Vazirmatn", sans-serif;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+.payment-button
+{
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    background-color: rgb(0, 255, 123);
+    font-family: "Vazirmatn", sans-serif;
+    font-size: 16px;
+    border: solid 1px black;
+    border-radius: 6px;
+    margin-right: 18px;
+    padding: 5px 10px;
+}
+
+.continue-button
+{
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    background-color: rgb(145, 145, 145);
+    font-family: "Vazirmatn", sans-serif;
+    font-size: 16px;
+    border: solid 1px black;
+    border-radius: 6px;
+    margin-right: 20px;
+    padding: 5px 10px;
+}
+
+.order-summary
+{
+    margin-right: 18px;
+}
+
+#payment-form
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#payment-form input:not([type="radio"]), #payment-form select
+{
+    font-family: "Vazirmatn", sans-serif;
+    width: 250px;
+    margin: 0;
+}
+
+.delivery-method
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+
+#payment-form button
+{
+    width: 100px;
+    align-self: center;
+    color: black;
+    background-color: greenyellow;
+    font-family: "Vazirmatn", sans-serif;
+    border-radius: 7px;
+}
+
+.success
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 90vh;
+    gap: 10px;
+}
+
+.message
+{
+    color: green;
+}
+
+.myorders
+{
+    text-decoration: none;
+    color: black;
+}
+
+.backhome
+{
+    text-decoration: none;
+    color: gray;
+}
