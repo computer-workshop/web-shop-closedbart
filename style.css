@@ -520,3 +520,30 @@ body
     font-family: "Vazirmatn", sans-serif;
     border-radius: 7px;
 }
+
+.success
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 90vh;
+    gap: 10px;
+}
+
+.message
+{
+    color: green;
+}
+
+.myorders
+{
+    text-decoration: none;
+    color: black;
+}
+
+.backhome
+{
+    text-decoration: none;
+    color: gray;
+}
