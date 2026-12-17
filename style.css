@@ -589,3 +589,106 @@ body
     margin: 0 auto;
     margin-top: 50px;
 }
+
+@media (max-width: 600px)
+{
+    .genres-cards
+    {
+        flex-wrap: wrap;
+    }
+
+    .genres-box
+    {
+        width: 250px;
+        height: 250px;
+    }
+
+    .special-offers
+    {
+        gap: 25px;
+    }
+
+    .special-products
+    {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+}
+
+@media (max-width: 600px)
+{
+    .filters
+    {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .search-box
+    {
+        margin-right: 0;
+        width: 100%;
+    }
+
+    .search-box input
+    {
+        flex: 1;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 600px)
+{
+    .cart-item
+    {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .cart-item img
+    {
+        width: 100px;
+        height: 100px;
+        margin-right: 0;
+    }
+
+    .cart-item-info
+    {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .cart-item-info h2
+    {
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+
+    .unit-price
+    {
+        font-size: 13px;
+    }
+
+    .item-total
+    {
+        font-size: 14px;
+    }
+
+    .remove-button
+    {
+        padding: 5px 10px;
+    }
+}
+
+@media (max-width: 600px)
+{
+    #album-details
+    {
+        width: 85%;
+        max-width: 85%;
+        box-sizing: border-box;
+        margin: auto;
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+}
