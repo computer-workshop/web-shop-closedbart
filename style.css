@@ -407,3 +407,77 @@ body
 {
     font-family: "Vazirmatn", sans-serif;
 }
+
+.cart-title
+{
+    font-weight: bolder;
+}
+
+.your-products
+{
+    margin-right: 18px;
+}
+
+.cart-item
+{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.cart-item img
+{
+    width: 150px;
+    height: 150px;
+    margin-right: 18px;
+    object-fit: cover;
+}
+
+.cart-items
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#cart-empty
+{
+    display: none;
+}
+
+.remove-button
+{
+    text-decoration: none;
+    color: white;
+    background-color: red;
+    font-family: "Vazirmatn", sans-serif;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+.payment-button
+{
+    text-decoration: none;
+    color: black;
+    background-color: rgb(0, 255, 123);
+    font-family: "Vazirmatn", sans-serif;
+    font-size: 16px;
+    border-radius: 6px;
+    margin-right: 18px;
+}
+
+.continue-button
+{
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    font-family: "Vazirmatn", sans-serif;
+    font-size: 16px;
+    border-radius: 6px;
+    margin-right: 20px;
+}
+
+.order-summary
+{
+    margin-right: 18px;
+}
