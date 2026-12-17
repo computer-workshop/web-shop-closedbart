@@ -547,3 +547,45 @@ body
     text-decoration: none;
     color: gray;
 }
+
+#orders-empty
+{
+    display: none;
+}
+
+#orders-empty a
+{
+    text-decoration: none;
+    color: gray;
+}
+
+#orders-table
+{
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    text-align: center;
+    direction: rtl;
+    font-family: "Vazirmatn", sans-serif;
+}
+
+#orders-table th, #orders-table td
+{
+    border: 1px solid black;
+    padding: 15px;
+    font-family: "Vazirmatn", sans-serif;
+}
+
+.backpro-orders
+{
+    text-decoration: none;
+    color: black;
+    background-color: rgb(164, 215, 243);
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 5px;
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    margin-top: 50px;
+}
