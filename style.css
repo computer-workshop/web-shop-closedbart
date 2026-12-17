@@ -487,3 +487,36 @@ body
 {
     margin-right: 18px;
 }
+
+#payment-form
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#payment-form input:not([type="radio"]), #payment-form select
+{
+    font-family: "Vazirmatn", sans-serif;
+    width: 250px;
+    margin: 0;
+}
+
+.delivery-method
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+
+#payment-form button
+{
+    width: 100px;
+    align-self: center;
+    color: black;
+    background-color: greenyellow;
+    font-family: "Vazirmatn", sans-serif;
+    border-radius: 7px;
+}
