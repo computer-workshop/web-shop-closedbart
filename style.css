@@ -1,6 +1,7 @@
 body
 {
     font-family: "Vazirmatn", sans-serif;
+    padding-top: 90px;
 }
 
 .header nav ul
@@ -46,7 +47,6 @@ body
     text-align: center;
     display: flex;
     flex-direction: column;
-    margin-top: 90px;
 }
 
 .hero-content
@@ -699,5 +699,41 @@ body
         margin: auto;
         max-height: 80vh;
         overflow-y: auto;
+    }
+}
+
+/*phase 2*/
+
+#menu-toggle
+{
+    display: none;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px)
+{
+    #menu-toggle
+    {
+        display: block;
+    }
+
+    #main-nav
+    {
+        display: none;
+    }
+
+    #main-nav.active
+    {
+        display: block;
+    }
+
+    #main-nav ul
+    {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
     }
 }
