@@ -56,6 +56,9 @@
         data-id="31"
         data-name="UTOPIA"
         data-price="1600000"
+        data-artist="ترویس اسکات"
+        data-genre="هیپ‌‌هاپ"
+        data-year="2023"
         data-category="rap"
         dir="rtl">
             <button class="cover" popovertarget="album-details">
@@ -76,6 +79,9 @@
         data-id="32"
         data-name="ICEMAN"
         data-price="1300000"
+        data-artist="دریک"
+        data-genre="هیپ‌‌هاپ"
+        data-year="2026"
         data-category="rap"
         dir="rtl">
             <button class="cover" popovertarget="album-details">
@@ -96,6 +102,9 @@
         data-id="33"
         data-name="HIT ME HARD AND SOFT"
         data-price="2000000"
+        data-artist="بیلی آیلیش"
+        data-genre="پاپ"
+        data-year="2024"
         data-category="pop"
         dir="rtl">
             <button class="cover" popovertarget="album-details">
@@ -116,6 +125,9 @@
         data-id="34"
         data-name="METEORA"
         data-price="1000000"
+        data-artist="لینکین پارک"
+        data-genre="راک"
+        data-year="2003"
         data-category="rock"
         dir="rtl">
             <button class="cover" popovertarget="album-details">
@@ -138,6 +150,9 @@
         data-id="35"
         data-name="CURRENTS"
         data-price="1200000"
+        data-artist="تیم ایمپالا"
+        data-genre="پاپ"
+        data-year="2015"
         data-category="pop"
         dir="rtl">
             <button class="cover" popovertarget="album-details">
@@ -158,7 +173,11 @@
         data-id="36"
         data-name="DAUGHTER FROM HELL"
         data-price="900000"
-        data-category="pop" dir="rtl">
+        data-artist="گریسی آبرامز"
+        data-genre="پاپ"
+        data-year="2026"
+        data-category="pop"
+        dir="rtl">
             <button class="cover" popovertarget="album-details">
                 <img src="images/album covers/Pop/Daughter from Hell (Deluxe).jpg" alt="Daughter from Hell">
             </button>
@@ -177,6 +196,9 @@
         data-id="37"
         data-name="IN UTERO"
         data-price="1300000"
+        data-artist="نیروانا"
+        data-genre="راک"
+        data-year="1993"
         data-category="rock"
         dir="rtl">
             <button class="cover" popovertarget="album-details">
@@ -197,6 +219,9 @@
         data-id="38"
         data-name="ABBEY ROAD"
         data-price="1000000"
+        data-artist="د بیتلز"
+        data-genre="راک"
+        data-year="1969"
         data-category="rock"
         dir="rtl">
             <button class="cover" popovertarget="album-details">
@@ -217,52 +242,59 @@
 
     <div id="album-details" popover dir="rtl">
 
-        <img src="images/album covers/Hip Hop/UTOPIA.jpg" alt="UTOPIA">
-        <h2>UTOPIA</h2>
-        <p>قیمت: 1,600,000 تومان</p>
-        <p>وضعیت موجودی: موجود</p>
+        <div id="modal-product">
 
-        <label for="cover-type">نوع نسخه:</label>
-        <select id="cover-type">
-            <option>نسخه معمولی</option>
-            <option>نسخه ویژه</option>
-        </select>
+            <img src="" alt="">
 
-        <br><br>
+            <h2></h2>
 
-        <label for="quantity">تعداد:</label>
-        <input type="number" id="quantity" min="1" value="1">
+            <p class="modal-price"></p>
 
-        <br><br>
+            <p class="modal-stock">وضعیت موجودی: موجود</p>
 
-        <button type="button">افزودن به سبد</button>
+            <label for="cover-type">نوع نسخه:</label>
+            <select id="cover-type">
+                <option>نسخه معمولی</option>
+                <option>نسخه ویژه</option>
+            </select>
 
-        <p>آلبوم UTOPIA از ترویس اسکات</p>
+            <br><br>
 
-        <h3>مشخصات محصول</h3>
+            <label for="quantity">تعداد:</label>
+            <input type="number" id="quantity" min="1" value="1">
 
-        <table border="1">
-            <tr>
-                <th>مشخصه</th>
-                <th>توضیحات</th>
-            </tr>
-            <tr>
-                <td>نام آلبوم</td>
-                <td>UTOPIA</td>
-            </tr>
-            <tr>
-                <td>خواننده</td>
-                <td>ترویس اسکات</td>
-            </tr>
-            <tr>
-                <td>سبک</td>
-                <td>هیپ‌هاپ</td>
-            </tr>
-            <tr>
-                <td>سال انتشار</td>
-                <td>2023</td>
-            </tr>
-        </table>
+            <br><br>
+
+            <button type="button" class="modal-add-to-cart">افزودن به سبد</button>
+
+            <p class="modal-description"></p>
+
+            <h3>مشخصات محصول</h3>
+
+            <table border="1">
+                <tr>
+                    <th>مشخصه</th>
+                    <th>توضیحات</th>
+                </tr>
+                <tr>
+                    <td>نام آلبوم</td>
+                    <td id="modal-name"></td>
+                </tr>
+                <tr>
+                    <td>خواننده</td>
+                    <td id="modal-artist"></td>
+                </tr>
+                <tr>
+                    <td>سبک</td>
+                    <td id="modal-genre"></td>
+                </tr>
+                <tr>
+                    <td>سال انتشار</td>
+                    <td id="modal-year"></td>
+                </tr>
+            </table>
+
+            </div>
 
         <button type="button" popovertarget="album-details" popovertargetaction="hide">
             بستن
@@ -278,6 +310,9 @@
         data-id="41"
         data-name="NITROUS"
         data-price="900000"
+        data-artist="دان تالیور"
+        data-genre="هیپ‌‌هاپ"
+        data-year="2026"
         data-category="rap"
         dir="rtl">
             <div class="cover-container">
@@ -302,6 +337,9 @@
         data-id="42"
         data-name="BLOND"
         data-price="800000"
+        data-artist="فرانک اوشن"
+        data-genre="پاپ"
+        data-year="2016"
         data-category="pop"
         dir="rtl">
             <div class="cover-container">
@@ -340,6 +378,7 @@
     <script src="js/menu.js"></script>
     <script src="js/storage.js"></script>
     <script src="js/products.js"></script>
+    <script src="js/modal.js"></script>
     
 </body>
 </html>
