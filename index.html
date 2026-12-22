@@ -73,6 +73,9 @@
             data-id="11"
             data-name="NITROUS"
             data-price="900000"
+            data-artist="دان تالیور"
+            data-genre="هیپ‌‌هاپ"
+            data-year="2026"
             data-category="rap"
             dir="rtl">
                 <div class="cover-container">
@@ -97,6 +100,9 @@
             data-id="12"
             data-name="BLOND"
             data-price="800000"
+            data-artist="فرانک اوشن"
+            data-genre="پاپ"
+            data-year="2016"
             data-category="pop"
             dir="rtl">
                 <div class="cover-container">
@@ -121,6 +127,9 @@
             data-id="13"
             data-name="METALLICA"
             data-price="850000"
+            data-artist="متالیکا"
+            data-genre="راک"
+            data-year="2021"
             data-category="rock"
             dir="rtl">
                 <div class="cover-container">
@@ -145,6 +154,9 @@
             data-id="14"
             data-name="AFTER HOURS"
             data-price="1000000"
+            data-artist="د ویکند"
+            data-genre="پاپ"
+            data-year="2020"
             data-category="pop"
             dir="rtl">
                 <div class="cover-container">
@@ -178,6 +190,9 @@
         data-id="21"
         data-name="GRADUATION"
         data-price="1000000"
+        data-artist="کانیه وست"
+        data-genre="هیپ‌‌هاپ"
+        data-year="2007"
         data-category="rap"
         dir="rtl">
             <button class="cover" popovertarget="album-details">
@@ -198,6 +213,9 @@
         data-id="22"
         data-name="ASTROWORLD"
         data-price="1500000"
+        data-artist="ترویس اسکات"
+        data-genre="هیپ‌‌هاپ"
+        data-year="2018"
         data-category="rap"
         dir="rtl">
             <button class="cover" popovertarget="album-details">
@@ -218,6 +236,9 @@
         data-id="23"
         data-name="THE DARK SIDE OF THE MOON"
         data-price="1200000"
+        data-artist="پینک فلوید"
+        data-genre="راک"
+        data-year="1973"
         data-category="rock"
         dir="rtl">
             <button class="cover" popovertarget="album-details">
@@ -238,6 +259,9 @@
         data-id="24"
         data-name="21"
         data-price="800000"
+        data-artist="ادل"
+        data-genre="پاپ"
+        data-year="2011"
         data-category="pop"
         dir="rtl">
             <button class="cover" popovertarget="album-details">
@@ -261,52 +285,59 @@
 
     <div id="album-details" popover dir="rtl">
 
-        <img src="images/album covers/Hip Hop/UTOPIA.jpg" alt="UTOPIA">
-        <h2>UTOPIA</h2>
-        <p>قیمت: 1,600,000 تومان</p>
-        <p>وضعیت موجودی: موجود</p>
+        <div id="modal-product">
 
-        <label for="cover-type">نوع نسخه:</label>
-        <select id="cover-type">
-            <option>نسخه معمولی</option>
-            <option>نسخه ویژه</option>
-        </select>
+            <img src="" alt="">
 
-        <br><br>
+            <h2></h2>
 
-        <label for="quantity">تعداد:</label>
-        <input type="number" id="quantity" min="1" value="1">
+            <p class="modal-price"></p>
 
-        <br><br>
+            <p class="modal-stock">وضعیت موجودی: موجود</p>
 
-        <button type="button">افزودن به سبد</button>
+            <label for="cover-type">نوع نسخه:</label>
+            <select id="cover-type">
+                <option>نسخه معمولی</option>
+                <option>نسخه ویژه</option>
+            </select>
 
-        <p>آلبوم UTOPIA از ترویس اسکات</p>
+            <br><br>
 
-        <h3>مشخصات محصول</h3>
+            <label for="quantity">تعداد:</label>
+            <input type="number" id="quantity" min="1" value="1">
 
-        <table border="1">
-            <tr>
-                <th>مشخصه</th>
-                <th>توضیحات</th>
-            </tr>
-            <tr>
-                <td>نام آلبوم</td>
-                <td>UTOPIA</td>
-            </tr>
-            <tr>
-                <td>خواننده</td>
-                <td>ترویس اسکات</td>
-            </tr>
-            <tr>
-                <td>سبک</td>
-                <td>هیپ‌هاپ</td>
-            </tr>
-            <tr>
-                <td>سال انتشار</td>
-                <td>2023</td>
-            </tr>
-        </table>
+            <br><br>
+
+            <button type="button" class="modal-add-to-cart">افزودن به سبد</button>
+
+            <p class="modal-description"></p>
+
+            <h3>مشخصات محصول</h3>
+
+            <table border="1">
+                <tr>
+                    <th>مشخصه</th>
+                    <th>توضیحات</th>
+                </tr>
+                <tr>
+                    <td>نام آلبوم</td>
+                    <td id="modal-name"></td>
+                </tr>
+                <tr>
+                    <td>خواننده</td>
+                    <td id="modal-artist"></td>
+                </tr>
+                <tr>
+                    <td>سبک</td>
+                    <td id="modal-genre"></td>
+                </tr>
+                <tr>
+                    <td>سال انتشار</td>
+                    <td id="modal-year"></td>
+                </tr>
+            </table>
+
+            </div>
 
         <button type="button" popovertarget="album-details" popovertargetaction="hide">
             بستن
@@ -353,6 +384,7 @@
     <script src="js/menu.js"></script>
     <script src="js/storage.js"></script>
     <script src="js/products.js"></script>
+    <script src="js/modal.js"></script>
 
 </body>
 </html>
