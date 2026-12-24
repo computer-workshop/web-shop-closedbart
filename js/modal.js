@@ -1,4 +1,4 @@
-const quickButtons = document.querySelectorAll(".quick-view");
+const quickButtons = document.querySelectorAll(".quick-view, .cover, .album-name");
 let currentCard;
 
 quickButtons.forEach(button =>
@@ -19,9 +19,9 @@ quickButtons.forEach(button =>
         document.querySelector(".modal-price").textContent = "قیمت: " + Number(price).toLocaleString("en-US") + " تومان";
         document.querySelector(".modal-description").textContent = description;
         document.getElementById("modal-name").textContent = name;
-        document.getElementById("modal-artist").textContent = card.dataset.artist;
-        document.getElementById("modal-genre").textContent = card.dataset.genre;
-        document.getElementById("modal-year").textContent = card.dataset.year;
+        document.getElementById("modal-artist").textContent = currentCard.dataset.artist;
+        document.getElementById("modal-genre").textContent = currentCard.dataset.genre;
+        document.getElementById("modal-year").textContent = currentCard.dataset.year;
     });
 });
 
